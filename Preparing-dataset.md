@@ -8,7 +8,8 @@ Output for example run:
 
 `$ python prepare_dataset.py --path=../data --data-dir=/datasets/ee285f-public/caltech_pedestrians_usa/`
 
-`data/
+```
+data/
 
 -- data_train.csv
 
@@ -16,11 +17,12 @@ Output for example run:
 
 -- data_test.csv
 
--- dataset.log`
-
+-- dataset.log
+```
 Extra detail on Caltech Pedestrian dataset organization:
 
-`caltech_pedestrians_usa/
+```
+caltech_pedestrians_usa/
 
 -- scripts/..
 
@@ -42,6 +44,7 @@ Extra detail on Caltech Pedestrian dataset organization:
 
 ----- annotations/
 
------ annotations.json # All labels here`
+----- annotations.json # All labels here
+```
 
 
