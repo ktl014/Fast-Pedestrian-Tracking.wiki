@@ -1,5 +1,9 @@
 Welcome to the Fast-Pedestrian-Tracking wiki!
 
+To download the dataset copy the github repository:
+
+`$ git clone https://github.com/mitmul/caltech-pedestrian-dataset-converter.git`
+
 To prepare the dataset, run the following commands:
 
 `$ python prepare_dataset.py --path=/path/to/output --data-dir=/datasets/ee285f-public/caltech_pedestrians_usa/ `
