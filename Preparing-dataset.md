@@ -10,7 +10,7 @@ To prepare the dataset, run the following commands:
 
 Output for example run:
 
-`$ python prepare_dataset.py --path=../data --data-dir=/datasets/ee285f-public/caltech_pedestrians_usa/`
+`$ python prepare_dataset.py --path=../dataset --data-dir=/datasets/ee285f-public/caltech_pedestrians_usa/`
 
 ```
 data/
